@@ -1,0 +1,25 @@
+{
+  "_id": "f0fa88845b242494",
+  "name": "Inteligente",
+  "type": "trait",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Estratégia, lógica, análise.</p>",
+    "keyword": "Inteligente"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "rpg-conceito-basico",
+    "systemVersion": "1.0.0",
+    "coreVersion": "12.331",
+    "createdTime": 1777635115829,
+    "modifiedTime": 1777635115829,
+    "lastModifiedBy": null
+  }
+}

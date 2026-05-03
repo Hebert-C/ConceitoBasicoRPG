@@ -1,0 +1,25 @@
+{
+  "_id": "894efa55c659b3cf",
+  "name": "Impulsivo",
+  "type": "flaw",
+  "img": "icons/svg/skull.svg",
+  "system": {
+    "description": "<p>Age sem pensar.</p>",
+    "keyword": "Impulsivo"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "rpg-conceito-basico",
+    "systemVersion": "1.0.0",
+    "coreVersion": "12.331",
+    "createdTime": 1777635115830,
+    "modifiedTime": 1777635115830,
+    "lastModifiedBy": null
+  }
+}

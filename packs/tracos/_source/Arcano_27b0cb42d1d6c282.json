@@ -1,0 +1,25 @@
+{
+  "_id": "27b0cb42d1d6c282",
+  "name": "Arcano",
+  "type": "trait",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Magia, energia, fenômenos sobrenaturais.</p>",
+    "keyword": "Arcano"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "rpg-conceito-basico",
+    "systemVersion": "1.0.0",
+    "coreVersion": "12.331",
+    "createdTime": 1777635115827,
+    "modifiedTime": 1777635115827,
+    "lastModifiedBy": null
+  }
+}

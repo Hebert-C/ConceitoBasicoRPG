@@ -1,0 +1,38 @@
+{
+  "id": "rpg-conceito-basico",
+  "title": "RPG Conceito Básico",
+  "description": "Sistema narrativo enxuto baseado em Traços, Defeitos e d6. Magia livre, dano em estados, Pontos de Protagonismo.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "12",
+    "maximum": "12"
+  },
+  "authors": [
+    {
+      "name": "Mestre da Mesa"
+    }
+  ],
+  "esmodules": [
+    "module/rpg-conceito.mjs"
+  ],
+  "styles": [
+    "styles/rpg-conceito.css"
+  ],
+  "languages": [
+    {
+      "lang": "pt-BR",
+      "name": "Português (Brasil)",
+      "path": "lang/pt-BR.json"
+    }
+  ],
+  "packs": [],
+  "grid": {
+    "distance": 1.5,
+    "units": "m"
+  },
+  "primaryTokenAttribute": "damage.points",
+  "url": "https://github.com/Hebert-C/ConceitoBasicoRPG",
+  "manifest": "https://raw.githubusercontent.com/Hebert-C/ConceitoBasicoRPG/main/system.json",
+  "download": "https://github.com/Hebert-C/ConceitoBasicoRPG/releases/latest/download/rpg-conceito-basico.zip"
+}

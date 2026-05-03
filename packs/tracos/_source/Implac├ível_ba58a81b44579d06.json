@@ -1,0 +1,25 @@
+{
+  "_id": "ba58a81b44579d06",
+  "name": "Implacável",
+  "type": "trait",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Foco total, não desiste, intimidador.</p>",
+    "keyword": "Implacável"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "rpg-conceito-basico",
+    "systemVersion": "1.0.0",
+    "coreVersion": "12.331",
+    "createdTime": 1777635115829,
+    "modifiedTime": 1777635115829,
+    "lastModifiedBy": null
+  }
+}

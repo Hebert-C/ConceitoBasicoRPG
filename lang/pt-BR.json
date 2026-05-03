@@ -1,0 +1,24 @@
+{
+  "RPG.ItemType.trait": "Traço",
+  "RPG.ItemType.flaw": "Defeito",
+  "RPG.ItemType.equipment": "Equipamentos",
+  "RPG.ItemType.consumable": "Consumíveis",
+  "RPG.ItemType.unique": "Únicos",
+  "RPG.ItemType.spell": "Magias",
+
+  "RPG.NewItem.trait": "Novo Traço",
+  "RPG.NewItem.flaw": "Novo Defeito",
+  "RPG.NewItem.equipment": "Novo Equipamento",
+  "RPG.NewItem.consumable": "Novo Consumível",
+  "RPG.NewItem.unique": "Novo Item Único",
+  "RPG.NewItem.spell": "Nova Magia",
+
+  "TYPES.Actor.character": "Personagem",
+  "TYPES.Actor.npc": "NPC",
+  "TYPES.Item.trait": "Traço",
+  "TYPES.Item.flaw": "Defeito",
+  "TYPES.Item.equipment": "Equipamento",
+  "TYPES.Item.consumable": "Consumível",
+  "TYPES.Item.unique": "Item Único",
+  "TYPES.Item.spell": "Magia"
+}

@@ -1,0 +1,25 @@
+{
+  "_id": "ba1a24789539c79f",
+  "name": "Criativo",
+  "type": "trait",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Soluções improvisadas, ideias malucas que funcionam.</p>",
+    "keyword": "Criativo"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "rpg-conceito-basico",
+    "systemVersion": "1.0.0",
+    "coreVersion": "12.331",
+    "createdTime": 1777635115828,
+    "modifiedTime": 1777635115828,
+    "lastModifiedBy": null
+  }
+}

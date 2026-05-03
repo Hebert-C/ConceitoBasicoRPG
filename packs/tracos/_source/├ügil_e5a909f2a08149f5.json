@@ -1,0 +1,25 @@
+{
+  "_id": "e5a909f2a08149f5",
+  "name": "Ágil",
+  "type": "trait",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Movimentos rápidos, acrobacias, reflexos.</p>",
+    "keyword": "Ágil"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "rpg-conceito-basico",
+    "systemVersion": "1.0.0",
+    "coreVersion": "12.331",
+    "createdTime": 1777635115827,
+    "modifiedTime": 1777635115827,
+    "lastModifiedBy": null
+  }
+}

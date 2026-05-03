@@ -1,0 +1,19 @@
+<form class="{{cssClass}} item-equipment" autocomplete="off">
+  <header class="sheet-header item-header">
+    <img src="{{item.img}}" data-edit="img"/>
+    <input name="name" type="text" value="{{item.name}}" placeholder="Nome do Equipamento" class="charname"/>
+  </header>
+  <section class="sheet-body">
+    <p class="hint"><i class="fas fa-shield-alt"></i> Equipamento sempre funciona. Concede vantagem em um único tipo de teste.</p>
+    <label>
+      <span>Vantagem em qual tipo de teste?</span>
+      <input type="text" name="system.advantageOn" value="{{system.advantageOn}}" placeholder="ex: combate corpo-a-corpo"/>
+    </label>
+    <label class="checkbox">
+      <input type="checkbox" name="system.equipped" {{checked system.equipped}}/>
+      <span>Equipado</span>
+    </label>
+    <h3>Descrição</h3>
+    {{editor enrichedDescription target="system.description" button=true editable=editable engine="prosemirror"}}
+  </section>
+</form>

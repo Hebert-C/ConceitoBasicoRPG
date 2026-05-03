@@ -1,0 +1,19 @@
+<form class="{{cssClass}} item-spell" autocomplete="off">
+  <header class="sheet-header item-header">
+    <img src="{{item.img}}" data-edit="img"/>
+    <input name="name" type="text" value="{{item.name}}" placeholder="Nome da Magia" class="charname"/>
+  </header>
+  <section class="sheet-body">
+    <p class="hint"><i class="fas fa-magic"></i> Magia é livre. Descreva o efeito como uma cena de filme. Quanto mais absurdo, maior o risco.</p>
+    <label>
+      <span>Efeito narrado</span>
+      <textarea name="system.effect" rows="3" placeholder="ex: Faço o chão tremer e abrir uma fenda sob o inimigo">{{system.effect}}</textarea>
+    </label>
+    <label>
+      <span>Risco / Custo definido pelo Mestre</span>
+      <textarea name="system.risk" rows="2" placeholder="ex: a fenda também pode te engolir">{{system.risk}}</textarea>
+    </label>
+    <h3>Descrição</h3>
+    {{editor enrichedDescription target="system.description" button=true editable=editable engine="prosemirror"}}
+  </section>
+</form>

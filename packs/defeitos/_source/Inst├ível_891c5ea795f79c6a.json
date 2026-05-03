@@ -1,0 +1,25 @@
+{
+  "_id": "891c5ea795f79c6a",
+  "name": "Instável",
+  "type": "flaw",
+  "img": "icons/svg/skull.svg",
+  "system": {
+    "description": "<p>Emoções fora de controle.</p>",
+    "keyword": "Instável"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "rpg-conceito-basico",
+    "systemVersion": "1.0.0",
+    "coreVersion": "12.331",
+    "createdTime": 1777635115831,
+    "modifiedTime": 1777635115831,
+    "lastModifiedBy": null
+  }
+}

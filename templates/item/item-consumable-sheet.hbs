@@ -1,0 +1,19 @@
+<form class="{{cssClass}} item-consumable" autocomplete="off">
+  <header class="sheet-header item-header">
+    <img src="{{item.img}}" data-edit="img"/>
+    <input name="name" type="text" value="{{item.name}}" placeholder="Nome do Consumível" class="charname"/>
+  </header>
+  <section class="sheet-body">
+    <p class="hint"><i class="fas fa-flask"></i> Uso único, efeito significativo. Geralmente some depois de utilizado.</p>
+    <label>
+      <span>Efeito</span>
+      <textarea name="system.effect" rows="2" placeholder="ex: Cura todos os ferimentos">{{system.effect}}</textarea>
+    </label>
+    <label>
+      <span>Usos restantes</span>
+      <input type="number" name="system.uses" value="{{system.uses}}" min="0" max="10"/>
+    </label>
+    <h3>Descrição</h3>
+    {{editor enrichedDescription target="system.description" button=true editable=editable engine="prosemirror"}}
+  </section>
+</form>

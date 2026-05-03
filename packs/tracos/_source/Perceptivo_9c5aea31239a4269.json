@@ -1,0 +1,25 @@
+{
+  "_id": "9c5aea31239a4269",
+  "name": "Perceptivo",
+  "type": "trait",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Notar detalhes, perigo, pistas.</p>",
+    "keyword": "Perceptivo"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "rpg-conceito-basico",
+    "systemVersion": "1.0.0",
+    "coreVersion": "12.331",
+    "createdTime": 1777635115829,
+    "modifiedTime": 1777635115829,
+    "lastModifiedBy": null
+  }
+}

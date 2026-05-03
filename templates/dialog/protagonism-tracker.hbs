@@ -1,0 +1,46 @@
+<div class="protagonism-tracker-content">
+
+  <section class="characters-section">
+    <h3><i class="fas fa-star"></i> Pontos de Protagonismo</h3>
+    {{#if characters.length}}
+      {{#each characters as |c|}}
+        <div class="pp-row" data-actor-id="{{c.id}}">
+          <img src="{{c.img}}" class="pp-avatar"/>
+          <span class="pp-name">{{c.name}}</span>
+          <button type="button" class="pp-spend" title="Gastar PP"><i class="fas fa-minus"></i></button>
+          <span class="pp-count">{{c.value}} PP</span>
+          <button type="button" class="pp-recover" title="Recuperar PP"><i class="fas fa-plus"></i></button>
+        </div>
+      {{/each}}
+    {{else}}
+      <p class="empty-hint">Nenhum personagem-jogador ainda. Crie atores do tipo "Personagem" e atribua a um jogador.</p>
+    {{/if}}
+  </section>
+
+  <section class="infortunio-section {{#if infortunioOverflow}}danger{{/if}}">
+    <h3><i class="fas fa-skull"></i> Pontos de Infortúnio (Mestre)</h3>
+    <div class="infortunio-row">
+      <div class="infortunio-pips">
+        {{#times infortunioMax}}
+          <span class="inf-pip" data-index="{{this}}"></span>
+        {{/times}}
+        <span class="inf-extra">{{#if infortunioOverflow}}+{{/if}}</span>
+      </div>
+      <span class="inf-count">{{infortunio}} / {{infortunioMax}}</span>
+    </div>
+
+    {{#if isGM}}
+      <div class="inf-controls">
+        <button type="button" class="infortunio-add"><i class="fas fa-plus"></i> +1</button>
+        <button type="button" class="infortunio-spend" {{#unless infortunioOverflow}}disabled{{/unless}}>
+          <i class="fas fa-bolt"></i> Iniciar Infortúnio (-3)
+        </button>
+        <button type="button" class="infortunio-reset"><i class="fas fa-undo"></i> Resetar</button>
+      </div>
+    {{/if}}
+
+    {{#if infortunioOverflow}}
+      <p class="warning"><i class="fas fa-exclamation-triangle"></i> O Mestre deve iniciar um Infortúnio em breve!</p>
+    {{/if}}
+  </section>
+</div>

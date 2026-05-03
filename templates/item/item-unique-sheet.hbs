@@ -1,0 +1,19 @@
+<form class="{{cssClass}} item-unique" autocomplete="off">
+  <header class="sheet-header item-header">
+    <img src="{{item.img}}" data-edit="img"/>
+    <input name="name" type="text" value="{{item.name}}" placeholder="Nome do Item Único" class="charname"/>
+  </header>
+  <section class="sheet-body">
+    <p class="hint"><i class="fas fa-gem"></i> Quebra regras, mas cobra um preço alto.</p>
+    <label>
+      <span>Efeito (o que ele faz?)</span>
+      <textarea name="system.effect" rows="2">{{system.effect}}</textarea>
+    </label>
+    <label>
+      <span>Preço (o que cobra?)</span>
+      <textarea name="system.cost" rows="2" placeholder="ex: drena 1 ponto de vida do portador">{{system.cost}}</textarea>
+    </label>
+    <h3>Descrição</h3>
+    {{editor enrichedDescription target="system.description" button=true editable=editable engine="prosemirror"}}
+  </section>
+</form>

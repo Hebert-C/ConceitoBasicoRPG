@@ -1,0 +1,25 @@
+{
+  "_id": "5f6e2efa0ea0885d",
+  "name": "Ingênuo",
+  "type": "flaw",
+  "img": "icons/svg/skull.svg",
+  "system": {
+    "description": "<p>Confia fácil demais.</p>",
+    "keyword": "Ingênuo"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "rpg-conceito-basico",
+    "systemVersion": "1.0.0",
+    "coreVersion": "12.331",
+    "createdTime": 1777635115830,
+    "modifiedTime": 1777635115830,
+    "lastModifiedBy": null
+  }
+}

@@ -1,0 +1,55 @@
+<form class="{{cssClass}}" autocomplete="off">
+  <header class="sheet-header npc-header">
+    <img class="profile-img" src="{{actor.img}}" data-edit="img"/>
+    <div class="header-fields">
+      <input name="name" type="text" value="{{actor.name}}" placeholder="Nome do NPC" class="charname"/>
+      <div class="npc-meta">
+        <label>
+          <span>Função</span>
+          <input type="text" name="system.role" value="{{system.role}}" placeholder="ex: Guarda da cidade"/>
+        </label>
+        <label>
+          <span>Ameaça</span>
+          <select name="system.threat">
+            <option value="comum" {{#if (eq system.threat "comum")}}selected{{/if}}>Comum</option>
+            <option value="perigoso" {{#if (eq system.threat "perigoso")}}selected{{/if}}>Perigoso</option>
+            <option value="elite" {{#if (eq system.threat "elite")}}selected{{/if}}>Elite</option>
+            <option value="chefe" {{#if (eq system.threat "chefe")}}selected{{/if}}>Chefe</option>
+          </select>
+        </label>
+      </div>
+      <button type="button" class="roll-button big">
+        <i class="fas fa-dice-d6"></i> Rolar Teste
+      </button>
+    </div>
+  </header>
+
+  <section class="sheet-body">
+    <div class="block damage-block">
+      <h3><i class="fas fa-heart-broken"></i> Estado: <span class="state-name" style="color: {{currentState.color}};">{{currentState.emoji}} {{currentState.label}}</span></h3>
+
+      <div class="damage-track">
+        {{#each damageStatesView as |state|}}
+          <div class="damage-segment {{#if state.filled}}filled{{/if}}"
+               data-value="{{state.value}}"
+               style="--state-color: {{state.color}};">
+            <span class="emoji">{{state.emoji}}</span>
+            <span class="label">{{state.label}}</span>
+          </div>
+        {{/each}}
+      </div>
+
+      <div class="damage-controls">
+        <button type="button" class="damage-apply" data-amount="-1"><i class="fas fa-plus"></i> Curar</button>
+        <button type="button" class="damage-apply" data-amount="1">+1</button>
+        <button type="button" class="damage-apply" data-amount="2">+2</button>
+        <button type="button" class="damage-apply" data-amount="3">+3</button>
+      </div>
+    </div>
+
+    <div class="block">
+      <h3>Notas</h3>
+      {{editor enrichedNotes target="system.notes" button=true editable=editable engine="prosemirror"}}
+    </div>
+  </section>
+</form>

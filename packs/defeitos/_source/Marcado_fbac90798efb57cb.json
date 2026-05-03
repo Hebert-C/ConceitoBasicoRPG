@@ -1,0 +1,25 @@
+{
+  "_id": "fbac90798efb57cb",
+  "name": "Marcado",
+  "type": "flaw",
+  "img": "icons/svg/skull.svg",
+  "system": {
+    "description": "<p>Alguém (ou algo) está atrás de você.</p>",
+    "keyword": "Marcado"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "rpg-conceito-basico",
+    "systemVersion": "1.0.0",
+    "coreVersion": "12.331",
+    "createdTime": 1777635115831,
+    "modifiedTime": 1777635115831,
+    "lastModifiedBy": null
+  }
+}

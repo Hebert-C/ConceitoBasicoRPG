@@ -1,0 +1,149 @@
+<form class="{{cssClass}}" autocomplete="off">
+
+  {{!-- ============ HEADER ============ --}}
+  <header class="sheet-header">
+    <img class="profile-img" src="{{actor.img}}" data-edit="img" title="{{actor.name}}"/>
+    <div class="header-fields">
+      <input name="name" type="text" value="{{actor.name}}" placeholder="Nome do Personagem" class="charname"/>
+
+      <div class="trait-flaw-row">
+        <label class="trait-label">
+          <span class="tag-icon"><i class="fas fa-bolt"></i></span>
+          <span class="tag-name">Traço</span>
+          <input type="text" name="system.trait" value="{{system.trait}}" placeholder="ex: Ágil"/>
+        </label>
+        <label class="flaw-label">
+          <span class="tag-icon"><i class="fas fa-skull"></i></span>
+          <span class="tag-name">Defeito</span>
+          <input type="text" name="system.flaw" value="{{system.flaw}}" placeholder="ex: Impulsivo"/>
+        </label>
+      </div>
+
+      <button type="button" class="roll-button big">
+        <i class="fas fa-dice-d6"></i> Rolar Teste
+      </button>
+    </div>
+  </header>
+
+  {{!-- ============ TABS ============ --}}
+  <nav class="sheet-tabs tabs">
+    <a class="item" data-tab="main"><i class="fas fa-user"></i> Principal</a>
+    <a class="item" data-tab="items"><i class="fas fa-box"></i> Itens</a>
+    <a class="item" data-tab="notes"><i class="fas fa-book"></i> Notas</a>
+  </nav>
+
+  <section class="sheet-body">
+
+    {{!-- ============ TAB MAIN ============ --}}
+    <div class="tab" data-tab="main">
+
+      {{!-- Background --}}
+      <div class="block">
+        <h3><i class="fas fa-feather"></i> Background</h3>
+        <textarea name="system.background" placeholder="{{backgroundPlaceholder}}" rows="3">{{system.background}}</textarea>
+      </div>
+
+      {{!-- Damage Track --}}
+      <div class="block damage-block">
+        <h3><i class="fas fa-heart-broken"></i> Estado: <span class="state-name" style="color: {{currentState.color}};">{{currentState.emoji}} {{currentState.label}}</span></h3>
+
+        <div class="damage-track">
+          {{#each damageStatesView as |state|}}
+            <div class="damage-segment {{#if state.filled}}filled{{/if}}"
+                 data-value="{{state.value}}"
+                 style="--state-color: {{state.color}};"
+                 title="{{state.label}} ({{state.value}})">
+              <span class="emoji">{{state.emoji}}</span>
+              <span class="label">{{state.label}}</span>
+            </div>
+          {{/each}}
+        </div>
+
+        <div class="damage-controls">
+          <button type="button" class="damage-apply" data-amount="-1" title="Curar 1 ponto">
+            <i class="fas fa-plus"></i> Curar
+          </button>
+          <button type="button" class="damage-apply" data-amount="1" title="Dano leve">+1 Leve</button>
+          <button type="button" class="damage-apply" data-amount="2" title="Dano moderado">+2 Moderado</button>
+          <button type="button" class="damage-apply" data-amount="3" title="Dano grave">+3 Grave</button>
+        </div>
+      </div>
+
+      {{!-- Protagonism --}}
+      <div class="block protagonism-block">
+        <h3>
+          <i class="fas fa-star"></i> Pontos de Protagonismo
+          <button type="button" class="open-tracker mini-btn" title="Abrir tracker">
+            <i class="fas fa-external-link-alt"></i>
+          </button>
+        </h3>
+        <div class="protagonism-row">
+          <button type="button" class="protagonism-spend" title="Gastar 1 PP (transforma em Ponto de Infortúnio)">
+            <i class="fas fa-minus"></i>
+          </button>
+          <div class="pp-display">
+            <span class="pp-text">{{system.protagonism.value}} PP</span>
+            <div class="pp-pips">
+              {{#each protagonismPips as |pip|}}
+                <span class="pp-pip {{#if pip.active}}active{{/if}}"></span>
+              {{/each}}
+            </div>
+          </div>
+          <button type="button" class="protagonism-recover" title="Recuperar 1 PP">
+            <i class="fas fa-plus"></i>
+          </button>
+        </div>
+        <p class="hint">Gastar PP transforma o resultado de qualquer rolagem em <strong>1</strong> ou <strong>6</strong>. Vira Ponto de Infortúnio para o Mestre.</p>
+      </div>
+    </div>
+
+    {{!-- ============ TAB ITEMS ============ --}}
+    <div class="tab" data-tab="items">
+      <div class="items-header">
+        <h3><i class="fas fa-box"></i> Inventário ({{totalItems}}/3 + magias)</h3>
+        <div class="item-create-row">
+          <button type="button" class="item-create" data-type="equipment"><i class="fas fa-shield-alt"></i> Equipamento</button>
+          <button type="button" class="item-create" data-type="consumable"><i class="fas fa-flask"></i> Consumível</button>
+          <button type="button" class="item-create" data-type="unique"><i class="fas fa-gem"></i> Único</button>
+          <button type="button" class="item-create" data-type="spell"><i class="fas fa-magic"></i> Magia</button>
+        </div>
+      </div>
+
+      {{#each itemsByType as |list type|}}
+        {{#if list.length}}
+          <div class="item-group" data-type="{{type}}">
+            <h4>{{itemTypeLabel type}}</h4>
+            <ul class="item-list">
+              {{#each list as |item|}}
+                <li class="item" data-item-id="{{item.id}}">
+                  <img src="{{item.img}}" class="item-img"/>
+                  <div class="item-name">
+                    <strong>{{item.name}}</strong>
+                    {{#if item.system.advantageOn}}<small>Vantagem em: {{item.system.advantageOn}}</small>{{/if}}
+                    {{#if item.system.effect}}<small>{{item.system.effect}}</small>{{/if}}
+                  </div>
+                  <div class="item-controls">
+                    <a class="item-edit" title="Editar"><i class="fas fa-edit"></i></a>
+                    <a class="item-delete" title="Excluir"><i class="fas fa-trash"></i></a>
+                  </div>
+                </li>
+              {{/each}}
+            </ul>
+          </div>
+        {{/if}}
+      {{/each}}
+
+      {{#unless totalItems}}
+        {{#unless itemsByType.spell.length}}
+          <p class="empty-hint">Nenhum item ainda. Cada personagem começa com 1 item à escolha (máximo 3, sem contar magias).</p>
+        {{/unless}}
+      {{/unless}}
+    </div>
+
+    {{!-- ============ TAB NOTES ============ --}}
+    <div class="tab" data-tab="notes">
+      {{editor enrichedNotes target="system.notes" button=true editable=editable engine="prosemirror"}}
+    </div>
+
+  </section>
+</form>

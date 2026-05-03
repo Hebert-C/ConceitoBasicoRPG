@@ -1,0 +1,29 @@
+<div class="rpg-roll-dialog">
+  <p class="dialog-intro">Escolha o modo da rolagem:</p>
+
+  {{#if traitHint}}
+    <div class="hint-trait">
+      <i class="fas fa-bolt"></i> Seu Traço é <strong>{{traitHint}}</strong>.
+      Se aplicável, role com <strong>Vantagem</strong>.
+    </div>
+  {{/if}}
+
+  {{#if flawHint}}
+    <div class="hint-flaw">
+      <i class="fas fa-skull"></i> Seu Defeito é <strong>{{flawHint}}</strong>.
+      Se aplicável, role com <strong>Desvantagem</strong>.
+    </div>
+  {{/if}}
+
+  <label class="flavor-label">
+    <span>Descrição do teste (opcional)</span>
+    <input type="text" name="flavor" value="{{flavor}}" placeholder="ex: Pular o abismo"/>
+  </label>
+
+  <div class="result-table-preview">
+    <div class="row"><span class="d6 v1">1</span><span>Falha Crítica</span></div>
+    <div class="row"><span class="d6 v2">2-3</span><span>Falha</span></div>
+    <div class="row"><span class="d6 v4">4-5</span><span>Sucesso Parcial</span></div>
+    <div class="row"><span class="d6 v6">6</span><span>Sucesso Crítico</span></div>
+  </div>
+</div>

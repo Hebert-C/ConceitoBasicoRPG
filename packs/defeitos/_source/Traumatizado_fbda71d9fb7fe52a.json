@@ -1,0 +1,25 @@
+{
+  "_id": "fbda71d9fb7fe52a",
+  "name": "Traumatizado",
+  "type": "flaw",
+  "img": "icons/svg/skull.svg",
+  "system": {
+    "description": "<p>O passado pesa, o trauma volta.</p>",
+    "keyword": "Traumatizado"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "rpg-conceito-basico",
+    "systemVersion": "1.0.0",
+    "coreVersion": "12.331",
+    "createdTime": 1777635115832,
+    "modifiedTime": 1777635115832,
+    "lastModifiedBy": null
+  }
+}

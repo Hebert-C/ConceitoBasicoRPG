@@ -1,0 +1,30 @@
+<div class="rpg-roll-card">
+  <header class="card-header">
+    <img src="{{actorImg}}" class="card-avatar"/>
+    <div class="card-title">
+      <strong>{{actorName}}</strong>
+      <span class="card-mode"><i class="fas {{modeIcon}}"></i> {{modeLabel}}</span>
+    </div>
+  </header>
+
+  {{#if flavor}}
+    <div class="card-flavor">"{{flavor}}"</div>
+  {{/if}}
+
+  {{#if showMultipleDice}}
+    <div class="dice-pool">
+      {{#each allDice as |d|}}
+        <span class="die-result {{#if d.discarded}}discarded{{/if}} {{#if d.active}}active{{/if}} v{{d.value}}">{{d.value}}</span>
+      {{/each}}
+    </div>
+  {{/if}}
+
+  <div class="card-result {{result.cssClass}}" style="--result-color: {{result.color}};">
+    <div class="big-die">{{finalValue}}</div>
+    <div class="result-label">{{result.label}}</div>
+  </div>
+
+  <footer class="card-footer">
+    <small>{{formula}}</small>
+  </footer>
+</div>

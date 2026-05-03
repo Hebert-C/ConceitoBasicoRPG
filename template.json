@@ -1,0 +1,64 @@
+{
+  "Actor": {
+    "types": ["character", "npc"],
+    "templates": {
+      "common": {
+        "background": "",
+        "notes": "",
+        "damage": {
+          "points": 0,
+          "max": 4
+        }
+      }
+    },
+    "character": {
+      "templates": ["common"],
+      "trait": "",
+      "flaw": "",
+      "protagonism": {
+        "value": 2
+      }
+    },
+    "npc": {
+      "templates": ["common"],
+      "role": "",
+      "threat": "comum"
+    }
+  },
+  "Item": {
+    "types": ["trait", "flaw", "equipment", "consumable", "unique", "spell"],
+    "templates": {
+      "base": {
+        "description": ""
+      }
+    },
+    "trait": {
+      "templates": ["base"],
+      "keyword": ""
+    },
+    "flaw": {
+      "templates": ["base"],
+      "keyword": ""
+    },
+    "equipment": {
+      "templates": ["base"],
+      "advantageOn": "",
+      "equipped": false
+    },
+    "consumable": {
+      "templates": ["base"],
+      "effect": "",
+      "uses": 1
+    },
+    "unique": {
+      "templates": ["base"],
+      "effect": "",
+      "cost": ""
+    },
+    "spell": {
+      "templates": ["base"],
+      "effect": "",
+      "risk": ""
+    }
+  }
+}

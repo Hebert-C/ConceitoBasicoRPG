@@ -1,0 +1,14 @@
+<form class="{{cssClass}} item-trait" autocomplete="off">
+  <header class="sheet-header item-header">
+    <img src="{{item.img}}" data-edit="img"/>
+    <input name="name" type="text" value="{{item.name}}" placeholder="Nome do Traço" class="charname"/>
+  </header>
+  <section class="sheet-body">
+    <label>
+      <span>Palavra-chave</span>
+      <input type="text" name="system.keyword" value="{{system.keyword}}" placeholder="ex: Ágil"/>
+    </label>
+    <h3>Descrição</h3>
+    {{editor enrichedDescription target="system.description" button=true editable=editable engine="prosemirror"}}
+  </section>
+</form>
